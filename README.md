@@ -1,8 +1,8 @@
 # ModelGo Client Configs
 
-One-line setup scripts to connect AI coding clients (pi, Claude Code, Cursor, …) to the ModelGo unified model API.
+One-line setup scripts to connect AI coding clients (starting with pi) to the ModelGo unified model API.
 
-让 AI coding 客户端（pi、Claude Code、Cursor 等）一键接入 ModelGo 统一模型 API。
+让 AI coding 客户端（目前支持 pi）一键接入 ModelGo 统一模型 API。
 
 ## Quick Start · 快速开始
 
@@ -21,10 +21,6 @@ curl -fsSL https://raw.githubusercontent.com/modelgo/clients/main/pi/install.sh 
 ```bash
 curl -fsSL https://cdn.jsdelivr.net/gh/modelgo/clients@main/pi/install.sh | bash -s -- mgk_xxx
 ```
-
-### Claude Code / Cursor
-
-Coming soon · 规划中
 
 ## What it does · 做了什么
 
@@ -46,6 +42,9 @@ Coming soon · 规划中
 ```
 clients/
 ├── pi/install.sh        # pi 一键接入
-├── claude-code/         # 预留
-└── cursor/              # 预留
+└── LICENSE              # MIT
 ```
+
+## License · 许可证
+
+[MIT](LICENSE)
